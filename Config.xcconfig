@@ -1,0 +1,6 @@
+// Signing. To run on your own iPhone, put your values in Local.xcconfig beside this file (git ignores it):
+//   APP_ID = com.yourname.moodlog
+//   DEVELOPMENT_TEAM = your Apple team ID
+APP_ID = com.example.moodlog
+#include? "Local.xcconfig"
+PRODUCT_BUNDLE_IDENTIFIER = $(APP_ID)
